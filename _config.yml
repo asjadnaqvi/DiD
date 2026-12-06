@@ -1,6 +1,6 @@
 
 
-remote_theme: just-the-docs/just-the-docs
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 
 
 
@@ -16,7 +16,7 @@ back_to_top: true
 back_to_top_text: "Back to top"
 
 # Footer content
-footer_content: "Content by Asjad Naqvi (2020-2026). Distributed under an <a href=\"https://github.com/pmarsceill/just-the-docs/tree/master/LICENSE.txt\">MIT license.</a>"
+footer_content: "Content by Asjad Naqvi (2020-2026). Distributed under an <a href=\"https://github.com/just-the-docs/just-the-docs/blob/main/LICENSE.txt\">MIT license.</a>"
 
 # Footer last edited timestamp
 last_edit_timestamp: true 
@@ -26,7 +26,7 @@ last_edit_time_format: "%b %e %Y at %I:%M %p" # uses ruby's time format: https:/
 gh_edit_link: false # show or hide edit this page link
 gh_edit_link_text: "Edit this page on GitHub."
 gh_edit_repository: "https://github.com/asjadnaqvi/DiD" # the github URL for your repo
-gh_edit_branch: "master" # the branch that your docs is served from
+gh_edit_branch: "main" # the branch that your docs is served from
 # gh_edit_source: docs # the source that your files originate from
 gh_edit_view_mode: "tree" # "tree" or "edit" if you want the user to jump into the editor immediately
 
@@ -61,6 +61,8 @@ exclude:
    - Dockerfile
  # theme test code
    - fixtures/
+ # local archival material not meant for the site
+   - archive/
 
 
 include: ["docs"]
@@ -121,16 +123,13 @@ compress_html:
   comments: all
   endings: all
   startings: []
-  blanklines: false
+  blanklines: true # needed to render Mathjax correctly
   profile: false
   # ignore:
   #   envs: all
 
 
 usemathjax: true
-
-compress_html:
-  blanklines: true # needed to render Mathjax correctly
 
 #layout: default
 #title: UI Components

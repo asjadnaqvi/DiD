@@ -4,7 +4,7 @@ title: stackedev
 parent: Stata code
 nav_order: 8.1
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # stackedev
@@ -22,10 +22,10 @@ image: "../../../assets/images/DiD.png"
 
 - Based on: Cengiz, Dube, Lindner, Zipperer 2019. [The effect of minimum wages on low-wage jobs](https://academic.oup.com/qje/article/134/3/1405/5484905)
 - Program version (if available): -
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
-The dofile defines untreated units with `no_treat`, so the estimation call below uses `never_treat(no_treat)`.
+`stackedev` needs a dummy for never-treated units and a full set of leads and lags that are zeroed out for those units, with the first lead renamed as the omitted reference period. The block below rebuilds them from the shared setup data (the shared setup only generates leads from `F_2` onwards and does not zero them for untreated units).
 
 
 
@@ -46,11 +46,30 @@ help stackedev
 
 ## Test the command
 
-Define the reference year:
+Prepare the never-treated dummy, the leads and lags, and the reference period:
 
 ```stata
-ren F_1 ref  //base year
+gen no_treat = first_treat==.
 
+summ rel_time
+local relmin = abs(r(min))
+local relmax = abs(r(max))
+
+    // leads, including the first lead
+    cap drop F_*
+    forval x = 1/`relmin' {
+        gen     F_`x' = rel_time == -`x'
+        replace F_`x' = 0 if no_treat==1
+    }
+
+    // lags
+    cap drop L_*
+    forval x = 0/`relmax' {
+        gen     L_`x' = rel_time ==  `x'
+        replace L_`x' = 0 if no_treat==1
+    }
+
+ren F_1 ref  //base year
 ```
 
 Let's run the basic `stackedev` command:

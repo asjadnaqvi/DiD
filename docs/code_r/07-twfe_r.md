@@ -4,7 +4,7 @@ layout: default
 parent: R code
 nav_order: 1
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # The Twoway Fixed Effects (TWFE) model
@@ -427,4 +427,4 @@ interval (even through id=2 has already been treated!)
 
 Fully disentangling these combinations will take some more careful work,
 which why we defer to the next section on [Bacon
-decomposition](https://asjadnaqvi.github.io/DiD/docs/code_r/06_bacon_r/).
+decomposition]({{ "/docs/code_r/06_bacon_r/" | relative_url }}).

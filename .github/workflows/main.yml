@@ -28,9 +28,7 @@ jobs:
           bundler-cache: true
 
       - name: Build site
-        run: |
-          bundle install
-          bundle exec jekyll build -d _site
+        run: bundle exec jekyll build -d _site
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

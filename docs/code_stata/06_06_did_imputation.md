@@ -4,7 +4,7 @@ title: did_imputation
 parent: Stata code
 nav_order: 6
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # did_imputation
@@ -23,7 +23,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Borusyak, Jaravel, and Spiess. Imputation-based DiD estimators for staggered adoption.
 - Program version (if available): November 22, 2023
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 
@@ -41,7 +41,7 @@ help did_imputation
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 Let's try the basic `did_imputation` command with 10 leads and lags:
 

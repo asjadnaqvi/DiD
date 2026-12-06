@@ -4,7 +4,7 @@ title: Bacon decomposition
 parent: Stata code
 nav_order: 2
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # Bacon decomposition
@@ -19,7 +19,7 @@ image: "../../../assets/images/DiD.png"
 
 *This section has been updated and considerably improved thanks to [Daniel Sebastian Tello Trillo](https://sebastiantellotrillo.com/).*
 
-*Last updated: 16 May 2024*
+*Last checked: 06 Dec 2026*
 
 
 

@@ -4,7 +4,7 @@ title: staggered
 parent: Stata code
 nav_order: 17
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # staggered
@@ -23,7 +23,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: [Roth and Sant'Anna 2023](https://www.journals.uchicago.edu/doi/abs/10.1086/726581)
 - Program version (if available): version 0.7.1 24Sep2024
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 ## Installation
@@ -40,7 +40,7 @@ help staggered
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 Let's try the basic `staggered` command:
 

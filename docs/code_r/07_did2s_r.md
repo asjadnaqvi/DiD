@@ -4,7 +4,7 @@ title: did2s
 parent: R code
 nav_order: 3
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # did2s (Gardner 2021)

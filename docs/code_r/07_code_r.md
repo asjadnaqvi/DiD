@@ -2,10 +2,10 @@
 layout: default
 title: R code
 nav_order: 7
-permalink: /docs/code_r
+permalink: /docs/code_r/
 has_children: true
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # R code

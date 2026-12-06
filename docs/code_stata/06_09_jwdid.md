@@ -4,7 +4,7 @@ title: jwdid
 parent: Stata code
 nav_order: 9
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # jwdid
@@ -25,7 +25,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Wooldridge (2021). ETWFE-style DiD with staggered timing.
 - Program version (if available): v2.00 Paper Out
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 
@@ -47,7 +47,7 @@ help jwdid
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 
 Let's try the basic `jwdid` command:

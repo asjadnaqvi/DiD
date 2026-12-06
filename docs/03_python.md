@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Python packages
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 nav_order: 4
 ---
 
 # Python packages
 
-*(Last checked: 08 Sep 2026)*
+*(Last checked: 06 Dec 2026)*
 
 Only dedicated DiD packages are listed below. Add the package version and Python requirement to reproducible analyses; GitHub activity does not imply a stable release.
 

@@ -4,7 +4,7 @@ title: All estimators
 parent: Stata code
 nav_order: 20
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # All estimators
@@ -16,7 +16,7 @@ image: "../../../assets/images/DiD.png"
 1. TOC
 {:toc}
 
-*(Last updated: 06 Jul 2026)*
+*(Last checked: 06 Dec 2026)*
 
 ## Reproducibility
 
@@ -46,8 +46,7 @@ ssc install palettes, replace
 ssc install colrspace, replace
 
 // DiD packages
-ssc install drdid, replace
-ssc install csdid, replace
+net install csdid, from("https://raw.githubusercontent.com/pedrohcgs/csdid-stata/main") replace
 ssc install did_imputation, replace
 ssc install eventstudyinteract, replace
 ssc install did_multiplegt, replace
@@ -61,7 +60,7 @@ The `schemepack` package installs Stata graph schemes. You can `set scheme white
 
 ## Step 1: Create all the variables for all the DiD packages
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/) 
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }}) 
 
 
 ## Step 2: Run the packages and store the results
@@ -81,7 +80,7 @@ estimates store twfe
 *** csdid ***
 *************
 
-csdid Y, ivar(id) time(t) gvar(gvar) notyet
+csdid Y, ivar(id) time(t) gvar(gvar)
 
 estat event, window(-10 10) estore(csdd) 
 

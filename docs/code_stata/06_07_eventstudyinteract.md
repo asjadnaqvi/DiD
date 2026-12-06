@@ -4,7 +4,7 @@ title: eventstudyinteract
 parent: Stata code
 nav_order: 7
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # eventstudyinteract
@@ -23,7 +23,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Sun and Abraham (2020). [Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects](https://www.sciencedirect.com/science/article/pii/S030440762030378X)
 - Program version (if available): 0.5
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 - Additional info in this [blog post](https://kylebutts.com/blog/posts/2021-05-24-two-stage-difference-in-differences/).
 
@@ -44,7 +44,7 @@ help eventstudyinteract
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 
 

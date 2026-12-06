@@ -4,7 +4,7 @@ title: did_multiplegt_dyn
 parent: Stata code
 nav_order: 16
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # did_multiplegt_dyn
@@ -23,7 +23,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Chaisemartin and D'Haultfoeuille (2024).
 - Program version (if available): -
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 ## Installation
@@ -40,7 +40,7 @@ help did_multiplegt_dyn
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 Let's try the basic `did_multiplegt_dyn` command:
 

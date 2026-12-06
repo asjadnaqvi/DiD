@@ -4,7 +4,7 @@ title: sunab
 parent: R code
 nav_order: 6
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # fixest::sunab (Sun and Abraham 2020)

@@ -4,7 +4,7 @@ title: hdidregress
 parent: Stata code
 nav_order: 15
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # hdidregress
@@ -33,7 +33,7 @@ help hdidregress
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/).
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }}).
 
 
 

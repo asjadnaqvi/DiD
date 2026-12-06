@@ -4,7 +4,7 @@ title: lpdid
 parent: Stata code
 nav_order: 11
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # lpdid
@@ -23,7 +23,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Dube et. al. (2023). [A Local Projections Approach to Difference-in-Differences](https://www.nber.org/papers/w31184)
 - Program version (if available): -
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 
@@ -50,7 +50,7 @@ help lpdid
 
 Let's try the basic command:
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 
 ```stata

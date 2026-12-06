@@ -1,0 +1,18 @@
+.DS_Store
+.Rhistory
+
+# local-only working folders (not part of the published site)
+/dofiles
+/did_race2
+/old
+/papers
+/Wooldridge DiD
+/literature
+
+*.do
+*.py
+
+# Jekyll build output
+_site/
+.jekyll-cache/
+.sass-cache/

@@ -3,8 +3,8 @@ layout: default
 title: Resources
 nav_order: 5
 has_children: false
-image: "../../../assets/images/DiD.png"
-permalink: /docs/resources
+image: "/assets/images/DiD.png"
+permalink: /docs/resources/
 ---
 
 # Resources

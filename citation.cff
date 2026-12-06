@@ -4,6 +4,8 @@ authors:
   - family-names: Naqvi
     given-names: Asjad
     orcid: https://orcid.org/0000-0002-0986-6009
-title: "Notes on the DiD literature"
-version: Nov 2022
-date-released: 2022-09-11
+title: "DiD: tracking the difference-in-differences literature and software packages"
+version: Dec 2026
+date-released: 2026-12-06
+repository-code: https://github.com/asjadnaqvi/DiD
+url: https://asjadnaqvi.github.io/DiD/

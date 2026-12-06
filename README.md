@@ -3,7 +3,7 @@
 
 # DiD literature
 
-*Last checked: 08 Sep 2026*
+*Last checked: 06 Dec 2026*
 
 ## :dart: NOTE
 

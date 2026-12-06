@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Julia packages
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 nav_order: 5
 ---
 
 # Julia packages
 
-*(Last checked: 08 Sep 2026)*
+*(Last checked: 06 Dec 2026)*
 
 Only dedicated DiD packages are listed below. The current JuliaDiffinDiffs suite is installed with:
 

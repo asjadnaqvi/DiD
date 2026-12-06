@@ -4,7 +4,7 @@ title: csdid
 parent: Stata code
 nav_order: 5
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # csdid
@@ -21,16 +21,22 @@ image: "../../../assets/images/DiD.png"
 ## Notes
 
 - Based on: [Callaway and Sant'Anna 2021](https://www.sciencedirect.com/science/article/abs/pii/S0304407620303948)
-- Program version (if available): v1.72
+- Program version (if available): v2.0.0
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 ## Installation
 
 ```stata
-ssc install csdid, replace
+cap ado uninstall csdid
+net install csdid, from("https://raw.githubusercontent.com/pedrohcgs/csdid-stata/main") replace
+csdid version
 ```
+
+Version 2.0.0 is installed from the [csdid-stata GitHub repository](https://github.com/pedrohcgs/csdid-stata). Remove an existing SSC installation first because SSC currently provides the older Version 1.82 under the same command name. For a replication package, pin a full commit instead of using `main` and record the output of `csdid version`.
+
+The Version 2.0.0 defaults differ from older releases: the comparison group is not-yet-treated units, the base period is universal, and the estimator is doubly robust (`method(dr)`). For unbalanced panels, choose the balancing rule explicitly with `bal(full)`, `bal(none)`, or `bal(pair)`.
 
 Take a look at the help file:
 
@@ -42,7 +48,7 @@ help csdid
 ## Test the command
 
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 For `csdid` we need the *gvar* variable which equals the first_treat value for the treated, and 0 for the not treated:
 
@@ -54,7 +60,7 @@ recode gvar (. = 0)
 Let's try the basic `csdid` command:
 
 ```stata
-csdid Y, ivar(id) time(t) gvar(gvar) notyet
+csdid Y, ivar(id) time(t) gvar(gvar)
 ```
 
 And a very very long output will show up on the screen (combination explosion)! We can recover an event study with 10 leads and 10 lags as a post-estimation option:

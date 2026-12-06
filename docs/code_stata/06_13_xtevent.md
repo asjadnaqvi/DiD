@@ -4,7 +4,7 @@ title: xtevent
 parent: Stata code
 nav_order: 13
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # xtevent
@@ -24,7 +24,7 @@ image: "../../../assets/images/DiD.png"
 
 - Program version (if available): 3.1.0 July 11, 2024
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 
@@ -47,7 +47,7 @@ help xtevent
 
 Let's try the basic command:
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 
 ```stata

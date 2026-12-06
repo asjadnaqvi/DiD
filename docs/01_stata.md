@@ -1,22 +1,22 @@
 ---
 layout: default
 title: Stata packages
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 nav_order: 2
 ---
 
 # Stata packages
 
-*(Last checked: 08 Sep 2026)*
+*(Last checked: 06 Dec 2026)*
 
-Stata packages are listed in alphabetical order. Versions and availability can change, so check the linked documentation before reproducing an analysis. A list of [R packages is given here](https://asjadnaqvi.github.io/DiD/docs/02_R/).
+Stata packages are listed in alphabetical order. Versions and availability can change, so check the linked documentation before reproducing an analysis. A list of [R packages is given here]({{ "/docs/02_R/" | relative_url }}).
 
 
 
 | Name | Installation | Package by | Reference paper(s) |
 | --- | --- | --- | --- |
 | bacondecomp | `ssc install bacondecomp, replace` | Andrew Goodman-Bacon; Thomas Goldring; Austin Nichols | [Goodman-Bacon (2021)](https://www.sciencedirect.com/science/article/abs/pii/S0304407621001445) |
-| [csdid](https://friosavila.github.io/playingwithstata/main_csdid.html) | `ssc install csdid, replace` | Fernando Rios-Avila; Pedro H.C. Sant'Anna; Brantly Callaway | [Callaway & Sant'Anna (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0304407620303948) |
+| [csdid](https://psantanna.com/csdid/index.html) | `cap ado uninstall csdid`<br>`net install csdid, from("https://raw.githubusercontent.com/pedrohcgs/csdid-stata/main") replace` | Fernando Rios-Avila; Pedro H.C. Sant'Anna; Brantly Callaway | [Callaway & Sant'Anna (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0304407620303948) |
 | [csdid2](https://github.com/friosavila/stpackages/tree/main/csdid2) | [Instructions](https://github.com/friosavila/stpackages/tree/main/csdid2) | Fernando Rios-Avila | [Callaway & Sant'Anna (2020)](https://www.sciencedirect.com/science/article/abs/pii/S0304407620303948) |
 | [did2s](https://github.com/kylebutts/did2s_stata) | `ssc install did2s, replace` | Kyle Butts | [Gardner (2022)](https://arxiv.org/abs/2207.05943) |
 | [did_multiplegt](https://github.com/chaisemartinPackages) | `ssc install did_multiplegt, replace` | Clément de Chaisemartin; Xavier D'Haultfoeuille | [de Chaisemartin & D'Haultfoeuille (2020)](https://www.aeaweb.org/articles?id=10.1257/aer.20181169); [de Chaisemartin & D'Haultfoeuille (2021)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3751060) |

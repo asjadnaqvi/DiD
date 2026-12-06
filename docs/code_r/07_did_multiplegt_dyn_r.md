@@ -4,7 +4,7 @@ title: did_multiplegt_dyn
 parent: R code
 nav_order: 7
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # did_multiplegt_dyn (Chaisemartin and D'Haultfœuille 2024)

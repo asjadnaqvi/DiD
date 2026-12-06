@@ -4,7 +4,7 @@ title: wooldid
 parent: Stata code
 nav_order: 10
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # wooldid
@@ -24,7 +24,7 @@ image: "../../../assets/images/DiD.png"
 - Based on: Wooldridge's DiD framework and event-study implementation.
 - Program version (if available): -
 
-- Last checked: 7 Jul 2026
+- Last checked: 06 Dec 2026
 
 
 ## Installation and options
@@ -42,7 +42,7 @@ help wooldid
 
 ## Test the command
 
-Please make sure that you generate the shared setup data using the setup block given [here](https://asjadnaqvi.github.io/DiD/docs/code_stata/)
+Please make sure that you generate the shared setup data using the setup block given [here]({{ "/docs/code_stata/" | relative_url }})
 
 
 Let's try the basic `wooldid` command:

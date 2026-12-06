@@ -4,7 +4,7 @@ title: did_multiplegt
 parent: R code
 nav_order: 4
 mathjax: true
-image: "../../../assets/images/DiD.png"
+image: "/assets/images/DiD.png"
 ---
 
 # did_multiplegt (Chaisemartin and D'Haultfœuille 2020, 2021)
@@ -13,7 +13,7 @@ image: "../../../assets/images/DiD.png"
 ## Note
 {: .no_toc}
 
-To estimate event-study/dynamic effects, we strongly recommend using the <ins>much faster</ins> [did_multiplegt_dyn](https://asjadnaqvi.github.io/DiD/docs/code_r/07_did_multiplegt_dyn_r/) command. 
+To estimate event-study/dynamic effects, we strongly recommend using the <ins>much faster</ins> [did_multiplegt_dyn]({{ "/docs/code_r/07_did_multiplegt_dyn_r/" | relative_url }}) command. 
 
 In addition to that, did_multiplegt_dyn offers more options than did_multiplegt, among which:
 + **normalized**: estimation of the normalized dynamic effects (de Chaisemartin & D'Haultfoeuille, 2024);
