@@ -110,3 +110,5 @@ coefplot matrix(`b'), ci(`CI') vertical yline(0)
 ```
 
 <img src="../../../assets/images/staggered_1.png" width="100%">
+
+{% include related_papers.html package="staggered" %}

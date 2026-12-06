@@ -1,0 +1,49 @@
+# Topic taxonomy for the DiD papers list (docs/reading/04_resources.md).
+# Order here = section order on the page.
+- id: reviews
+  title: Surveys and practitioner guides
+  blurb: Start with these. They organize the whole literature and are the fastest route to understanding what matters.
+
+- id: twfe
+  title: TWFE diagnostics and weights
+  blurb: What goes wrong with two-way fixed effects under treatment-effect heterogeneity, and how to diagnose it.
+
+- id: staggered
+  title: Staggered adoption and heterogeneity-robust estimators
+  blurb: The core estimator literature. Most packages on this site implement a paper from this section.
+
+- id: continuous
+  title: Continuous, multi-valued, and fuzzy treatments
+  blurb: Designs where treatment is not a clean 0/1 switch.
+
+- id: pretrends
+  title: Parallel trends, pre-testing, and sensitivity
+  blurb: What parallel trends does and does not buy you, and how to assess it honestly.
+
+- id: inference
+  title: Inference and standard errors
+  blurb: Clustering, few treated groups, and design-based variance.
+
+- id: covariates
+  title: Covariates and conditional parallel trends
+  blurb: When parallel trends only holds conditional on covariates, and how to include them correctly.
+
+- id: nonlinear
+  title: Nonlinear and distributional DiD
+  blurb: Beyond average effects in linear models.
+
+- id: spillovers
+  title: Spillovers, interference, and misclassification
+  blurb: Violations of SUTVA and mismeasured treatment.
+
+- id: synth
+  title: Synthetic control hybrids
+  blurb: Estimators combining DiD with synthetic control ideas.
+
+- id: design
+  title: Design-based and matching approaches
+  blurb: Randomization-based perspectives and matching for panel data.
+
+- id: extensions
+  title: Other extensions and frontiers
+  blurb: Mediation, instruments, interval data, marginal treatment effects, and other active directions.

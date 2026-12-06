@@ -192,3 +192,5 @@ In order to plot the estimates we can use the `event_plot` (`ssc install event_p
 And we get this figure:
 
 <img src="../../../assets/images/eventstudyinteract_1.png" width="100%">
+
+{% include related_papers.html package="eventstudyinteract" %}

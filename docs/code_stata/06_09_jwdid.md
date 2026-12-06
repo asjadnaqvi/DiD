@@ -115,3 +115,5 @@ jwdid_plot
 
 
 <img src="../../../assets/images/jwdid_1.png" width="100%">
+
+{% include related_papers.html package="jwdid" %}

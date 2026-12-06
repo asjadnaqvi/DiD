@@ -237,3 +237,5 @@ In order to plot the estimates we can use the `event_plot` (`ssc install event_p
 And we get:
 
 <img src="../../../assets/images/stackedev_1.png" width="100%">
+
+{% include related_papers.html package="stackedev" %}

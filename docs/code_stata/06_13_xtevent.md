@@ -134,3 +134,5 @@ event_plot xt_b#xt_v, default_look graph_opt(xtitle("Periods since the event") y
 which gives us this figure:
 
 <img src="../../../assets/images/xtevent_1.png" width="100%">
+
+{% include related_papers.html package="xtevent" %}

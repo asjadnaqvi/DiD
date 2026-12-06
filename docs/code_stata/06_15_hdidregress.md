@@ -109,3 +109,5 @@ estat aggregation, dynamic(-10(1)10) graph
 ```
 
 <img src="../../../assets/images/hdid_aipw2.png" width="100%">
+
+{% include related_papers.html package="hdidregress" %}

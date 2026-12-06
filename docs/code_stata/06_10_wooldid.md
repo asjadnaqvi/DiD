@@ -87,3 +87,5 @@ The near-zero pretrend ATT supports the visual pre-period flatness in the event-
 The command's built-in graph option gives us:
 
 <img src="../../../assets/images/wooldid_1.png" width="100%">
+
+{% include related_papers.html package="wooldid" %}

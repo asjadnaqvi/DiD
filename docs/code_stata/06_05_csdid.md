@@ -157,3 +157,5 @@ event_plot cs, default_look graph_opt(xtitle("Periods since the event") ytitle("
 And we get this figure:
 
 <img src="../../../assets/images/csdid_1.png" height="300">
+
+{% include related_papers.html package="csdid" %}

@@ -760,13 +760,4 @@ Bacon Decomposition
 
 It is this decomposition and the negative weights that form the basis for the estimators in the new DiD packages that are discussed in sections below.
 
-
-
-
-
-
-
-
-
-
-
+{% include related_papers.html package="bacondecomp" %}

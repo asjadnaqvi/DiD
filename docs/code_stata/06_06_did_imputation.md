@@ -110,3 +110,5 @@ event_plot, default_look graph_opt(xtitle("Periods since the event") ytitle("Ave
 And we get this figure:
 
 <img src="../../../assets/images/did_imputation_1.png" width="100%">
+
+{% include related_papers.html package="did_imputation" %}

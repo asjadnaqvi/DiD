@@ -135,3 +135,5 @@ event_plot e(estimates)#e(variances), default_look ///
 ```
 
 <img src="../../../assets/images/did_multiplegt_dyn2.png" width="100%">
+
+{% include related_papers.html package="did_multiplegt_dyn" %}

@@ -1,0 +1,18 @@
+{% comment %}
+Renders a "Further reading" list of papers implemented by a given package.
+Usage: {% include related_papers.html package="csdid" %}
+Pulls from _data/papers.yml (software field). Renders nothing if no match.
+{% endcomment %}
+{% assign _rel_papers = site.data.papers | sort: "year" | reverse %}
+{% assign _rel_found = false %}
+{% for p in _rel_papers %}{% if p.software contains include.package %}{% assign _rel_found = true %}{% endif %}{% endfor %}
+{% if _rel_found %}
+
+## Further reading
+
+{% for p in _rel_papers %}{% if p.software contains include.package %}
+- {{ p.authors }} ({{ p.year }}). {% if p.url %}[{{ p.title }}]({{ p.url }}){% else %}{{ p.title }}{% endif %}{% if p.venue %}. *{{ p.venue }}*{% endif %}.
+{%- endif %}{% endfor %}
+
+See the [Resources]({{ "/docs/resources/" | relative_url }}) page for the full topic-organized reading list.
+{% endif %}

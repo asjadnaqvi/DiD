@@ -1,0 +1,788 @@
+# Bibliography for the DiD resources page and per-estimator "Further reading" sections.
+#
+# Schema per entry:
+#   key:      unique slug (authors-year)
+#   authors:  display string
+#   year:     integer (sort key; year sections are not rendered)
+#   title:    paper title (always quoted)
+#   url:      link (omit if none available)
+#   venue:    journal / series (omit for unpublished)
+#   status:   published | wp | preprint
+#   topics:   one or more ids from _data/topics.yml (paper appears in each)
+#   software: package names implementing the paper (used by _includes/related_papers.html)
+#   core:     true -> appears in the "Start here" shortlist
+#   note:     optional free text shown after the entry
+
+# ---------------------------------------------------------------- reviews ---
+
+- key: baker-callaway-cunningham-goodmanbacon-santanna-2026
+  authors: Andrew Baker, Brantly Callaway, Scott Cunningham, Andrew Goodman-Bacon, Pedro Sant'Anna
+  year: 2026
+  title: "Difference-in-Differences Designs: A Practitioner's Guide"
+  url: https://doi.org/10.1257/jel.20251650
+  venue: Journal of Economic Literature
+  status: published
+  topics: [reviews]
+  core: true
+
+- key: dechaisemartin-dhaultfoeuille-2023-survey
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2023
+  title: "Two-Way Fixed Effects and Differences-in-Differences with Heterogeneous Treatment Effects: A Survey"
+  url: https://academic.oup.com/ectj/article-abstract/26/3/C1/6604378
+  venue: The Econometrics Journal
+  status: published
+  topics: [reviews]
+  core: true
+
+- key: roth-santanna-bilinski-poe-2022
+  authors: Jonathan Roth, Pedro H. C. Sant'Anna, Alyssa Bilinski, John Poe
+  year: 2022
+  title: "What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature"
+  url: https://psantanna.com/files/RSBP_DiD_Review.pdf
+  status: published
+  topics: [reviews]
+  core: true
+
+- key: arkhangelsky-imbens-2024
+  authors: Dmitry Arkhangelsky, Guido W. Imbens
+  year: 2024
+  title: "Causal Models for Longitudinal and Panel Data: A Survey"
+  url: https://academic.oup.com/ectj
+  venue: The Econometrics Journal
+  status: published
+  topics: [reviews]
+
+- key: baker-larcker-wang-2022
+  authors: Andrew C. Baker, David F. Larcker, Charles C. Y. Wang
+  year: 2022
+  title: "How Much Should We Trust Staggered Difference-In-Differences Estimates?"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3794018
+  venue: Journal of Financial Economics
+  status: published
+  topics: [reviews, twfe]
+
+- key: dechaisemartin-dhaultfoeuille-2024-credible-answers
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2024
+  title: "Credible Answers to Hard Questions: Differences-in-Differences for Natural Experiments"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4487202
+  status: wp
+  topics: [reviews]
+  note: Book-length treatment, under contract with Princeton University Press (also listed under Books).
+
+- key: roth-2024-interpreting
+  authors: Jonathan Roth
+  year: 2024
+  title: "Interpreting Event-Studies from Recent Difference-in-Differences Methods"
+  url: https://arxiv.org/abs/2401.12309v2
+  status: preprint
+  topics: [reviews, pretrends]
+  note: 2026 revision of the 2024 paper.
+
+- key: abadie-angrist-frandsen-pischke-2025
+  authors: Alberto Abadie, Joshua D. Angrist, Brigham Frandsen, Jörn-Steffen Pischke
+  year: 2025
+  title: "Harvesting Differences-in-Differences and Event-Study Evidence"
+  url: https://doi.org/10.3386/w34550
+  venue: NBER Working Paper
+  status: wp
+  topics: [reviews]
+
+- key: bilinski-feng-hatfield-2026
+  authors: Alyssa Bilinski, Shuo Feng, Laura A. Hatfield
+  year: 2026
+  title: "Estimating Intervention Effects With Difference-in-Differences"
+  url: https://doi.org/10.1001/jama.2026.12551
+  venue: JAMA
+  status: published
+  topics: [reviews]
+  note: A guide aimed at health and medical researchers.
+
+# ------------------------------------------------------------------- twfe ---
+
+- key: goodmanbacon-2021
+  authors: Andrew Goodman-Bacon
+  year: 2021
+  title: "Difference-in-differences with variation in treatment timing"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407621001445
+  venue: Journal of Econometrics
+  status: published
+  topics: [twfe]
+  software: [bacondecomp]
+  core: true
+
+- key: dechaisemartin-dhaultfoeuille-2020
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2020
+  title: "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects"
+  url: https://www.aeaweb.org/articles?id=10.1257/aer.20181169
+  venue: American Economic Review
+  status: published
+  topics: [twfe, staggered]
+  software: [did_multiplegt]
+  core: true
+
+- key: sloczynski-2020
+  authors: Tymon Słoczyński
+  year: 2020
+  title: "Interpreting OLS Estimands When Treatment Effects Are Heterogeneous: Smaller Groups Get Larger Weights"
+  url: https://direct.mit.edu/rest/article-abstract/doi/10.1162/rest_a_00953/97692/Interpreting-OLS-Estimands-When-Treatment-Effects
+  venue: The Review of Economics and Statistics
+  status: published
+  topics: [twfe]
+
+- key: jakiela-2021
+  authors: Pamela Jakiela
+  year: 2021
+  title: "Simple Diagnostics for Two-Way Fixed Effects"
+  url: https://arxiv.org/abs/2103.13229
+  status: preprint
+  topics: [twfe]
+
+- key: imai-kim-2021
+  authors: Kosuke Imai, In Song Kim
+  year: 2021
+  title: "On the Use of Two-way Fixed Effects Regression Models for Causal Inference with Panel Data"
+  url: https://imai.fas.harvard.edu/research/files/FEmatch-twoway.pdf
+  venue: Political Analysis
+  status: published
+  topics: [twfe]
+
+- key: sun-shapiro-2022
+  authors: Liyang Sun, Jesse M. Shapiro
+  year: 2022
+  title: "Linear Panel Model with Heterogeneous Coefficients and Variation in Exposure"
+  url: https://doi.org/10.1257/jep.36.4.193
+  venue: Journal of Economic Perspectives
+  status: published
+  topics: [twfe]
+
+- key: goldsmithpinkham-hull-kolesar-2022
+  authors: Paul Goldsmith-Pinkham, Peter Hull, Michal Kolesár
+  year: 2022
+  title: "Contamination Bias in Linear Regressions"
+  url: https://www.nber.org/papers/w30108
+  venue: NBER Working Paper
+  status: wp
+  topics: [twfe]
+
+- key: schmidheiny-siegloch-2023
+  authors: Kurt Schmidheiny, Sebastian Siegloch
+  year: 2023
+  title: "On Event Studies and Distributed-Lags in Two-Way Fixed Effects Models: Identification, Equivalence, and Generalization"
+  url: https://onlinelibrary.wiley.com/doi/full/10.1002/jae.2971
+  venue: Journal of Applied Econometrics
+  status: published
+  topics: [twfe]
+
+- key: dechaisemartin-dhaultfoeuille-2023-several-treatments
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2023
+  title: "Two-Way Fixed Effects and Differences-in-Differences Estimators with Several Treatments"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407623001963
+  venue: Journal of Econometrics
+  status: published
+  topics: [twfe]
+
+- key: wooldridge-2025-mundlak
+  authors: Jeffrey M. Wooldridge
+  year: 2025
+  title: "Two-Way Fixed Effects, the Two-Way Mundlak Regression, and Difference-in-Differences Estimators"
+  url: https://link.springer.com/article/10.1007/s00181-025-02807-z
+  venue: Empirical Economics
+  status: published
+  topics: [twfe, staggered]
+  software: [jwdid, wooldid]
+  core: true
+
+- key: arkhangelsky-imbens-lei-luo-2021
+  authors: Dmitry Arkhangelsky, Guido Imbens, Lihua Lei, Xiaoman Luo
+  year: 2021
+  title: "Double-Robust Two-Way-Fixed-Effects Regression For Panel Data"
+  url: https://arxiv.org/abs/2107.13737
+  status: preprint
+  topics: [twfe]
+
+# -------------------------------------------------------------- staggered ---
+
+- key: callaway-santanna-2021
+  authors: Brantly Callaway, Pedro H. C. Sant'Anna
+  year: 2021
+  title: "Difference-in-Differences with multiple time periods"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407620303948
+  venue: Journal of Econometrics
+  status: published
+  topics: [staggered]
+  software: [csdid, csdid2, did, hdidregress]
+  core: true
+
+- key: sun-abraham-2021
+  authors: Liyang Sun, Sarah Abraham
+  year: 2021
+  title: "Estimating dynamic treatment effects in event studies with heterogeneous treatment effects"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S030440762030378X
+  venue: Journal of Econometrics
+  status: published
+  topics: [staggered]
+  software: [eventstudyinteract, sunab]
+  core: true
+
+- key: borusyak-jaravel-spiess-2024
+  authors: Kirill Borusyak, Xavier Jaravel, Jann Spiess
+  year: 2024
+  title: "Revisiting Event Study Designs: Robust and Efficient Estimation"
+  url: https://academic.oup.com/restud/article/91/6/3253/7601390
+  venue: The Review of Economic Studies
+  status: published
+  topics: [staggered]
+  software: [did_imputation]
+  core: true
+
+- key: dechaisemartin-dhaultfoeuille-2026-intertemporal
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2026
+  title: "Difference-in-Differences Estimators of Intertemporal Treatment Effects"
+  url: https://doi.org/10.1162/rest_a_01414
+  venue: The Review of Economics and Statistics
+  status: published
+  topics: [staggered]
+  software: [did_multiplegt_dyn]
+
+- key: dechaisemartin-etal-2025-didmultiplegtdyn
+  authors: Clément de Chaisemartin, Bingxue Li, Diego Ciccia, Mélitine Malézieux, Doulo Sow, David Arboleda, Romain Angotti, Xavier d'Haultfoeuille, Felix Knau, Henri Fabre, Anzony Quispe Rojas
+  year: 2025
+  title: "Event-Study Estimators and Variance Estimators Computed by the did_multiplegt_dyn Command"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5337463
+  status: wp
+  topics: [staggered]
+  software: [did_multiplegt_dyn]
+
+- key: gardner-thakral-to-yap-2025
+  authors: John Gardner, Neil Thakral, Linh Tô, Luther Yap
+  year: 2025
+  title: "Two-Stage Differences-in-Differences"
+  url: https://lutheryap.github.io/files/2sdd.pdf
+  status: wp
+  topics: [staggered]
+  software: [did2s]
+  note: Supersedes Gardner (2021, 2022) working-paper versions.
+
+- key: dube-girardi-jorda-taylor-2025
+  authors: Arindrajit Dube, Daniele Girardi, Òscar Jordà, Alan M. Taylor
+  year: 2025
+  title: "A Local Projections Approach to Difference-in-Differences Event Studies"
+  url: https://onlinelibrary.wiley.com/doi/10.1002/jae.70000
+  venue: Journal of Applied Econometrics
+  status: published
+  topics: [staggered]
+  software: [lpdid]
+
+- key: faletto-2025
+  authors: Hugo Faletto
+  year: 2025
+  title: "Fused Extended Two-Way Fixed Effects for Difference-in-Differences with Staggered Adoptions"
+  url: https://arxiv.org/abs/2312.05985
+  status: wp
+  topics: [staggered]
+
+- key: harmon-2024
+  authors: Nikolaj A. Harmon
+  year: 2024
+  title: "Difference-in-Differences and Efficient Estimation of Treatment Effects"
+  status: wp
+  topics: [staggered]
+  software: [did_stepwise]
+
+- key: roth-santanna-2023-staggered-rollout
+  authors: Jonathan Roth, Pedro H. C. Sant'Anna
+  year: 2023
+  title: "Efficient Estimation for Staggered Rollout Designs"
+  url: https://www.journals.uchicago.edu/doi/abs/10.1086/726581
+  venue: Journal of Political Economy Microeconomics
+  status: published
+  topics: [staggered]
+  software: [staggered]
+
+- key: cengiz-dube-lindner-zipperer-2019
+  authors: Doruk Cengiz, Arindrajit Dube, Attila Lindner, Ben Zipperer
+  year: 2019
+  title: "The Effect of Minimum Wages on Low-Wage Jobs"
+  url: https://doi.org/10.1093/qje/qjz014
+  venue: Quarterly Journal of Economics
+  status: published
+  topics: [staggered]
+  software: [stackedev]
+  note: The canonical application behind stacked event-study designs.
+
+- key: liu-wang-xu-2024
+  authors: Licheng Liu, Ye Wang, Yiqing Xu
+  year: 2024
+  title: "A Practical Guide to Counterfactual Estimators for Causal Inference with Time-Series Cross-Sectional Data"
+  url: https://onlinelibrary.wiley.com/doi/10.1111/ajps.12723
+  venue: American Journal of Political Science
+  status: published
+  topics: [staggered]
+  software: [fect]
+
+# ------------------------------------------------------------- continuous ---
+
+- key: callaway-goodmanbacon-santanna-2026-continuous
+  authors: Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant'Anna
+  year: 2026
+  title: "Difference-in-differences with a Continuous Treatment"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4716682
+  status: wp
+  topics: [continuous]
+
+- key: callaway-goodmanbacon-santanna-2024-eventstudies
+  authors: Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant'Anna
+  year: 2024
+  title: "Event-Studies with a Continuous Treatment"
+  url: https://www.aeaweb.org/articles?id=10.1257/pandp.20241047
+  venue: AEA Papers and Proceedings
+  status: published
+  topics: [continuous]
+
+- key: dechaisemartin-dhaultfoeuille-2024-heterogeneous-adoption
+  authors: Clément de Chaisemartin, Xavier D'Haultfœuille
+  year: 2024
+  title: "Two-way Fixed Effects and Differences-in-Differences Estimators in Heterogeneous Adoption Designs"
+  url: https://papers.ssrn.com/
+  status: wp
+  topics: [continuous]
+
+- key: dechaisemartin-etal-2022-continuous
+  authors: Clément de Chaisemartin, Xavier d'Haultfoeuille, Félix Pasquier, Gonzalo Vazquez-Bare
+  year: 2022
+  title: "Difference-in-Differences Estimators for Treatments Continuously Distributed at Every Period"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4011782
+  status: wp
+  topics: [continuous]
+
+- key: dhaultfoeuille-hoderlein-sasaki-2021
+  authors: Xavier D'Haultfoeuille, Stefan Hoderlein, Yuya Sasaki
+  year: 2021
+  title: "Nonparametric Difference-in-Differences in Repeated Cross-Sections with Continuous Treatments"
+  url: https://arxiv.org/abs/2104.14458
+  status: preprint
+  topics: [continuous]
+
+- key: dhaultfoeuille-hoderlein-sasaki-2013
+  authors: Xavier D'Haultfoeuille, Stefan Hoderlein, Yuya Sasaki
+  year: 2013
+  title: "Nonlinear difference-in-differences in repeated cross sections with continuous treatments"
+  url: https://www.econstor.eu/bitstream/10419/97404/1/766176037.pdf
+  status: wp
+  topics: [continuous, nonlinear]
+
+- key: zhang-2026
+  authors: Zheng Zhang
+  year: 2026
+  title: "Continuous difference-in-differences with double/debiased machine learning"
+  url: https://doi.org/10.1093/ectj/utaf024
+  venue: The Econometrics Journal
+  status: published
+  topics: [continuous]
+
+- key: jetsupphasuk-etal-2025
+  authors: Michael Jetsupphasuk, Chenwei Fang, Didong Li, Michael G. Hudgens
+  year: 2025
+  title: "Difference-in-differences with stochastic policy shifts of a continuous treatment"
+  url: https://arxiv.org/abs/2512.00296
+  status: preprint
+  topics: [continuous]
+
+- key: dechaisemartin-dhaultfoeuille-2018-fuzzy
+  authors: Clément de Chaisemartin, Xavier D'Haultfoeuille
+  year: 2018
+  title: "Fuzzy differences-in-differences"
+  url: https://academic.oup.com/restud/article-abstract/85/2/999/4096388
+  venue: The Review of Economic Studies
+  status: published
+  topics: [continuous]
+  software: [fuzzydid]
+
+# -------------------------------------------------------------- pretrends ---
+
+- key: rambachan-roth-2023
+  authors: Ashesh Rambachan, Jonathan Roth
+  year: 2023
+  title: "A More Credible Approach to Parallel Trends"
+  url: https://academic.oup.com/restud/advance-article-abstract/doi/10.1093/restud/rdad018/7039335
+  venue: The Review of Economic Studies
+  status: published
+  topics: [pretrends]
+  software: [honestdid]
+  core: true
+
+- key: roth-2022-pretest
+  authors: Jonathan Roth
+  year: 2022
+  title: "Pretest with Caution: Event-Study Estimates after Testing for Parallel Trends"
+  url: https://www.aeaweb.org/articles?id=10.1257/aeri.20210236
+  venue: American Economic Review Insights
+  status: published
+  topics: [pretrends]
+  software: [pretrends]
+
+- key: roth-santanna-2022-functional-form
+  authors: Jonathan Roth, Pedro H. C. Sant'Anna
+  year: 2022
+  title: "When Is Parallel Trends Sensitive to Functional Form?"
+  url: https://arxiv.org/pdf/2010.04814.pdf
+  status: published
+  topics: [pretrends]
+
+- key: marcus-santanna-2021
+  authors: Michelle Marcus, Pedro H. C. Sant'Anna
+  year: 2021
+  title: "The Role of Parallel Trends in Event Study Settings: An Application to Environmental Economics"
+  url: https://www.journals.uchicago.edu/doi/10.1086/711509
+  venue: Journal of the Association of Environmental and Resource Economists
+  status: published
+  topics: [pretrends]
+
+- key: freyaldenhoven-hansen-shapiro-2019
+  authors: Simon Freyaldenhoven, Christian Hansen, Jesse M. Shapiro
+  year: 2019
+  title: "Pre-event Trends in the Panel Event-Study Design"
+  url: https://www.aeaweb.org/articles?id=10.1257/aer.20180609
+  venue: American Economic Review
+  status: published
+  topics: [pretrends]
+  software: [xtevent]
+
+- key: freyaldenhoven-etal-2021
+  authors: Simon Freyaldenhoven, Christian Hansen, Jorge Pérez Pérez, Jesse M. Shapiro
+  year: 2021
+  title: "Visualization, Identification, and Estimation in the Linear Panel Event-Study Design"
+  url: https://www.nber.org/papers/w29170
+  venue: NBER Working Paper
+  status: wp
+  topics: [pretrends]
+  software: [xtevent]
+
+- key: ghanem-santanna-wuthrich-2025
+  authors: Dalia Ghanem, Pedro H. C. Sant'Anna, Kaspar Wüthrich
+  year: 2025
+  title: "Selection and Parallel Trends"
+  url: https://arxiv.org/abs/2203.09001
+  status: wp
+  topics: [pretrends]
+
+- key: callaway-dyal-santanna-tsyawo-2025
+  authors: Brantly Callaway, Derek Dyal, Pedro H. C. Sant'Anna, Emmanuel S. Tsyawo
+  year: 2025
+  title: "Beyond Parallel Trends: An Identification-Strategy-Robust Approach to Causal Inference with Panel Data"
+  url: https://arxiv.org/abs/2511.21977
+  status: preprint
+  topics: [pretrends]
+
+- key: fang-liebl-2025
+  authors: Chencheng Fang, Dominik Liebl
+  year: 2025
+  title: "Making Event Study Plots Honest: A Functional Data Approach to Causal Inference"
+  url: https://arxiv.org/abs/2512.06804
+  status: preprint
+  topics: [pretrends]
+
+# -------------------------------------------------------------- inference ---
+
+- key: bertrand-duflo-mullainathan-2004
+  authors: Marianne Bertrand, Esther Duflo, Sendhil Mullainathan
+  year: 2004
+  title: "How Much Should We Trust Differences-in-Differences Estimates?"
+  url: https://doi.org/10.1162/003355304772839588
+  venue: Quarterly Journal of Economics
+  status: published
+  topics: [inference]
+  core: true
+
+- key: hansen-2025
+  authors: Bruce E. Hansen
+  year: 2025
+  title: "Standard Errors for Difference-in-Difference Regression"
+  url: https://doi.org/10.1002/jae.3110
+  venue: Journal of Applied Econometrics
+  status: published
+  topics: [inference]
+
+- key: gerber-2026
+  authors: Isaac Gerber
+  year: 2026
+  title: "Design-Based Variance Estimation for Modern Heterogeneity-Robust Difference-in-Differences Estimators"
+  url: https://arxiv.org/abs/2605.04124
+  status: preprint
+  topics: [inference, design]
+
+- key: kim-park-2026
+  authors: Mijeong Kim, Mingue Park
+  year: 2026
+  title: "Variance Estimation in Matched Difference-in-Differences Designs"
+  url: https://doi.org/10.1002/sta4.70173
+  venue: Stat
+  status: published
+  topics: [inference]
+
+- key: ferman-pinto-2019
+  authors: Bruno Ferman, Cristine Pinto
+  year: 2019
+  title: "Inference in Differences-in-Differences with Few Treated Groups and Heteroskedasticity"
+  url: https://direct.mit.edu/rest/article-abstract/101/3/452/58517/Inference-in-Differences-in-Differences-with-Few
+  venue: The Review of Economics and Statistics
+  status: published
+  topics: [inference]
+
+- key: brewer-crossley-joyce-2017
+  authors: Mike Brewer, Thomas F. Crossley, Robert Joyce
+  year: 2017
+  title: "Inference with Difference-in-Differences Revisited"
+  url: https://doi.org/10.1515/jem-2016-0008
+  venue: Journal of Econometric Methods
+  status: published
+  topics: [inference]
+
+- key: sasaki-ura-2022
+  authors: Yuya Sasaki, Takuya Ura
+  year: 2022
+  title: "Estimation and Inference for Moments of Ratios with Robustness against Large Trimming Bias"
+  url: https://www.cambridge.org/core/journals/econometric-theory/article/abs/estimation-and-inference-for-moments-of-ratios-with-robustness-against-large-trimming-bias/6505FD01751EE01FEFFD34071C873FB6
+  venue: Econometric Theory
+  status: published
+  topics: [inference]
+
+# -------------------------------------------------------------- covariates ---
+
+- key: santanna-zhao-2020
+  authors: Pedro H. C. Sant'Anna, Jun Zhao
+  year: 2020
+  title: "Doubly robust difference-in-differences estimators"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407620301901
+  venue: Journal of Econometrics
+  status: published
+  topics: [covariates]
+  software: [drdid]
+
+- key: caetano-callaway-2024
+  authors: Carolina Caetano, Brantly Callaway
+  year: 2024
+  title: "Difference-in-Differences When Parallel Trends Holds Conditional on Covariates"
+  url: https://doi.org/10.48550/arXiv.2406.15288
+  status: preprint
+  topics: [covariates]
+
+- key: caetano-callaway-payne-santannarodrigues-2022
+  authors: Carolina Caetano, Brantly Callaway, Stroud Payne, Hugo Sant'Anna Rodrigues
+  year: 2022
+  title: "Difference in Differences with Time-Varying Covariates"
+  url: https://arxiv.org/abs/2202.02903
+  status: preprint
+  topics: [covariates]
+
+# --------------------------------------------------------------- nonlinear ---
+
+- key: athey-imbens-2006
+  authors: Susan Athey, Guido Imbens
+  year: 2006
+  title: "Identification and inference in nonlinear difference-in-differences models"
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0262.2006.00668.x
+  venue: Econometrica
+  status: published
+  topics: [nonlinear]
+  note: The changes-in-changes model.
+
+- key: bhattacharjee-li-xue-2026
+  authors: Satarupa Bhattacharjee, Bing Li, Lingzhou Xue
+  year: 2026
+  title: "A Test for Treatment Heterogeneity under a Distributional Difference-in-Difference Framework"
+  url: https://arxiv.org/abs/2606.21840
+  status: preprint
+  topics: [nonlinear]
+
+# -------------------------------------------------------------- spillovers ---
+
+- key: xu-2026
+  authors: Ruonan Xu
+  year: 2026
+  title: "Difference-in-differences with interference"
+  url: https://doi.org/10.1016/j.jeconom.2026.106304
+  venue: Journal of Econometrics
+  status: published
+  topics: [spillovers]
+
+- key: tagawa-2026
+  authors: Hayato Tagawa
+  year: 2026
+  title: "Identification and Estimation of Staggered Difference-in-Differences with Network Spillovers"
+  url: https://arxiv.org/abs/2605.15119
+  status: preprint
+  topics: [spillovers]
+
+- key: mealli-viviens-2025
+  authors: Fabrizia Mealli, Javier Viviens
+  year: 2025
+  title: "Difference-in-Differences in the Presence of Unknown Interference"
+  url: https://arxiv.org/abs/2512.21176
+  status: preprint
+  topics: [spillovers]
+
+- key: butts-2024
+  authors: Kyle Butts
+  year: 2024
+  title: "Difference-in-Differences Estimation with Spatial Spillovers"
+  url: https://www.kylebutts.com/files/Spillover.pdf
+  status: wp
+  topics: [spillovers]
+
+- key: negi-negi-2025
+  authors: Akanksha Negi, Digvijay S. Negi
+  year: 2025
+  title: "Difference-in-Differences With a Misclassified Treatment"
+  url: https://doi.org/10.1002/jae.3116
+  venue: Journal of Applied Econometrics
+  status: published
+  topics: [spillovers]
+
+# ------------------------------------------------------------------- synth ---
+
+- key: arkhangelsky-etal-2021-sdid
+  authors: Dmitry Arkhangelsky, Susan Athey, David A. Hirshberg, Guido Imbens, Stefan Wager
+  year: 2021
+  title: "Synthetic Difference in Differences"
+  url: https://www.aeaweb.org/articles?id=10.1257/aer.20190159
+  venue: American Economic Review
+  status: published
+  topics: [synth]
+  software: [sdid]
+  core: true
+
+- key: benmichael-feller-rothstein-2021
+  authors: Eli Ben-Michael, Avi Feller, Jesse Rothstein
+  year: 2021
+  title: "Synthetic Controls with Staggered Adoption"
+  url: https://arxiv.org/abs/1912.03290
+  status: preprint
+  topics: [synth]
+
+- key: ferman-pinto-2021
+  authors: Bruno Ferman, Cristine Pinto
+  year: 2021
+  title: "Synthetic Controls With Imperfect Pretreatment Fit"
+  url: https://qeconomics.org/ojs/index.php/qe/article/view/1599
+  venue: Quantitative Economics
+  status: published
+  topics: [synth]
+
+# ------------------------------------------------------------------ design ---
+
+- key: athey-imbens-2022
+  authors: Susan Athey, Guido W. Imbens
+  year: 2022
+  title: "Design-Based Analysis in Difference-In-Differences Settings with Staggered Adoption"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407621000488
+  venue: Journal of Econometrics
+  status: published
+  topics: [design]
+
+- key: imai-kim-wang-2021
+  authors: Kosuke Imai, In Song Kim, Erik Wang
+  year: 2021
+  title: "Matching Methods for Causal Inference with Time-Series Cross-Sectional Data"
+  url: https://imai.fas.harvard.edu/research/files/tscs.pdf
+  status: wp
+  topics: [design]
+
+- key: rosenbaum-rubin-2022
+  authors: P. Rosenbaum, D. Rubin
+  year: 2022
+  title: "Propensity scores in the design of observational studies for causal effects"
+  url: https://academic.oup.com/biomet/advance-article-abstract/doi/10.1093/biomet/asac054/6726181
+  venue: Biometrika
+  status: published
+  topics: [design]
+
+# -------------------------------------------------------------- extensions ---
+
+- key: santanna-xu-2026
+  authors: Pedro H. C. Sant'Anna, Yifan Xu
+  year: 2026
+  title: "Difference-in-Differences with compositional changes"
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0304407625002003
+  venue: Journal of Econometrics
+  status: published
+  topics: [extensions]
+
+- key: deng-wei-ouyang-2026
+  authors: Yuhao Deng, Haoyu Wei, Zhongzhe Ouyang
+  year: 2026
+  title: "Difference-in-differences with a mediator"
+  url: https://arxiv.org/abs/2604.24049
+  status: preprint
+  topics: [extensions]
+
+- key: raaschoupedersen-2026
+  authors: Jonas Skjold Raaschou-Pedersen
+  year: 2026
+  title: "Doubly Robust Instrumented Difference-in-Differences"
+  url: https://arxiv.org/abs/2605.03699
+  status: preprint
+  topics: [extensions]
+
+- key: kurisu-okamoto-otsu-2025
+  authors: Daisuke Kurisu, Yuta Okamoto, Taisuke Otsu
+  year: 2025
+  title: "Difference-in-Differences with Interval Data"
+  url: https://arxiv.org/abs/2512.08759
+  status: preprint
+  topics: [extensions]
+
+- key: picchetti-pinto-2022
+  authors: Pedro Picchetti, Cristine Pinto
+  year: 2022
+  title: "Marginal Treatment Effects in Difference-in-Differences"
+  url: https://www.dropbox.com/s/wegkelwx665bh8o/MTE%20in%20DiD.pdf?dl=0
+  status: wp
+  topics: [extensions]
+
+- key: fricke-2017
+  authors: Hans Fricke
+  year: 2017
+  title: "Identification based on difference-in-differences approaches with multiple treatments"
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/obes.12178
+  venue: Oxford Bulletin of Economics and Statistics
+  status: published
+  topics: [extensions]
+
+- key: gelman-hullman-kennedy-2023
+  authors: Andrew Gelman, Jessica Hullman, Lauren Kennedy
+  year: 2023
+  title: "Causal quartets: Different ways to attain the same average treatment effect"
+  url: http://www.stat.columbia.edu/~gelman/research/unpublished/causal_quartets.pdf
+  status: wp
+  topics: [extensions]
+
+- key: baker-gelbach-2022
+  authors: Andrew Baker, Jonah B. Gelbach
+  year: 2022
+  title: "Machine Learning and Predicted Returns for Event Studies in Securities Litigation"
+  url: https://andrewcbaker.netlify.app/publication/baker_gelbach_jlfa/Baker_Gelbach_JLFA.pdf
+  status: published
+  topics: [extensions]
+
+- key: dandl-etal-2022
+  authors: Susanne Dandl, Torsten Hothorn, Heidi Seibold, Erik Sverdrup, Stefan Wager, Achim Zeileis
+  year: 2022
+  title: "What Makes Forest-Based Heterogeneous Treatment Effect Estimators Work?"
+  url: https://arxiv.org/abs/2206.10323
+  status: preprint
+  topics: [extensions]
+
+- key: mitra-roy-small-2022
+  authors: Nandita Mitra, Jason Roy, Dylan Small
+  year: 2022
+  title: "The Future of Causal Inference"
+  url: https://academic.oup.com/aje/advance-article-abstract/doi/10.1093/aje/kwac108/6618833
+  venue: American Journal of Epidemiology
+  status: published
+  topics: [extensions]
