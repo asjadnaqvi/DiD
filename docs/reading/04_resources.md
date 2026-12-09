@@ -26,7 +26,7 @@ This section contains a miscellaneous collection of lecture notes, videos, paper
 
 ## Papers
 
-This section tracks *methods*: papers that introduce estimators, diagnostics, or inference procedures, that are implemented in software, or that survey the field. Applications of DiD methods are deliberately out of scope.
+This section tracks DiD *methods* papers that introduce estimators, diagnostics, or inference procedures, that are implemented in software, or that survey the field. Applications of DiD methods are not included here since this is an ever expanding field.
 
 {% assign all_papers = site.data.papers | sort: "year" | reverse %}
 
