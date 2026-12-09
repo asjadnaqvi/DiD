@@ -26,9 +26,7 @@ This section contains a miscellaneous collection of lecture notes, videos, paper
 
 ## Papers
 
-**Scope.** This section tracks *methods*: papers that introduce estimators, diagnostics, or inference procedures, that are implemented in software, or that survey the field. Applications of DiD methods are deliberately out of scope — the applied literature now grows faster than any hand-curated list can track. See [The applied literature](#the-applied-literature) below for how to find it.
-
-Papers are organized by topic rather than by year, and a paper can appear under more than one topic. All entries live in a structured data file, [`_data/papers.yml`](https://github.com/asjadnaqvi/DiD/blob/main/_data/papers.yml) — corrections and additions via pull request are very welcome: add one YAML block and this page updates itself.
+This section tracks *methods*: papers that introduce estimators, diagnostics, or inference procedures, that are implemented in software, or that survey the field. Applications of DiD methods are deliberately out of scope.
 
 {% assign all_papers = site.data.papers | sort: "year" | reverse %}
 
@@ -48,37 +46,31 @@ If you are new to modern DiD, this shortlist is the fastest route in:
 {%- endif %}{% endfor %}
 {% endfor %}
 
-### The applied literature
-
-Applications of DiD methods are no longer listed here. The fastest way to find them — complete and current every day — is to browse the papers citing the canonical methods, for example:
-
-- Callaway & Sant'Anna (2021): [citing papers on Semantic Scholar](https://api.semanticscholar.org/10.1016/j.jeconom.2020.12.001)
-- Goodman-Bacon (2021): [citing papers on Semantic Scholar](https://api.semanticscholar.org/10.1016/j.jeconom.2021.03.014)
-- de Chaisemartin & D'Haultfoeuille (2020): [citing papers on Semantic Scholar](https://api.semanticscholar.org/10.1257/aer.20181169)
-- Sun & Abraham (2021): [citing papers on Semantic Scholar](https://api.semanticscholar.org/10.1016/j.jeconom.2020.09.006)
-
-On any of those pages, open the *Citations* tab and filter by year or field. Google Scholar's "Cited by" on the same papers works equally well. Christine Cai also maintains a [working document](https://christinecai.github.io/PublicGoods/applied_micro_methods.pdf) listing recent applied-micro papers by method.
 
 ---
 
 ## Books
-Here are some books and book-length resources that are useful for modern DiD work:
+Here are some books and book-length resources that are useful for modern DiD work. Print editions and free online texts are both included; links point to publisher or author pages where possible.
 
-Clément de Chaisemartin, Xavier D'Haultfoeuille (2024). [Credible Answers to Hard Questions: Differences-in-Differences for Natural Experiments](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4487202). Working textbook under contract with Princeton University Press.
+Clément de Chaisemartin, Xavier D'Haultfoeuille. [Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions](https://press.princeton.edu/books/paperback/9780691264189/causal-inference-with-differences-in-differences). Princeton University Press print edition. See the online [coding solutions](https://credible-answers.github.io/did_book/).
 
 Martin Huber (2023). [Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R](https://mitpress.mit.edu/9780262545914/causal-analysis/).
 
 Sylvain Chabé-Ferret (2025). [Statistical Tools for Causal Inference](https://chabefer.github.io/STCI/).
 
-Miguel Hernán, Jamie Robins (2022). [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/).
+Nick Huntington-Klein (2025). [The Effect: An Introduction to Research Design and Causality (2nd ed.)](https://www.routledge.com/The-Effect-An-Introduction-to-Research-Design-and-Causality/Huntington-Klein/p/book/9781032580227). The free [online text](https://theeffectbook.net/) is also available.
 
-Nick Huntington-Klein (2021). [The Effect](https://theeffectbook.net/).
+Scott Cunningham (2026). [Causal Inference: The Remix (2nd ed.)](https://yalebooks.yale.edu/book/9780300272444/causal-inference/). The [online second edition](https://mixtape.scunning.com/) is a work in progress; the [first edition](https://mixtape-1ed.netlify.app/) remains available online.
 
-Scott Cunningham (2020). [Causal Inference: The Mix Tape](https://mixtape.scunning.com/).
+Miguel Hernán, Jamie Robins (2020). [Causal Inference: What If](https://miguelhernan.org/whatifbook). Free online-only text, updated by the authors; includes code and data.
+
+Paul J. Gertler et al. (2016). [Impact Evaluation in Practice (2nd ed.)](https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice). A free World Bank book with a chapter on difference-in-differences.
+
+Joshua D. Angrist, Jörn-Steffen Pischke (2009). [Mostly Harmless Econometrics: An Empiricist's Companion](https://www.mostlyharmlesseconometrics.com/). Chapter 5 covers fixed effects, difference-in-differences, and panel data.
 
 Joshua D. Angrist, Jörn-Steffen Pischke (2014). [Mastering 'Metrics](https://www.masteringmetrics.com/).
 
-Matheus Facure (2023). [Causal Inference for the Brave and True](https://matheusfacure.github.io/python-causality-handbook/landing-page.html).
+Matheus Facure Alves (2023). [Causal Inference for the Brave and True](https://matheusfacure.github.io/python-causality-handbook/landing-page.html).
 
 
 ---
@@ -87,13 +79,15 @@ Matheus Facure (2023). [Causal Inference for the Brave and True](https://matheus
 
 The blogs are sort of listed in terms of relevance. At least the first five entries can be considered as recommendations:
 
+The [Credible Answers](https://credible-answers.github.io/) site brings together a [guide to choosing a DiD estimator](https://credible-answers.github.io/Which-Difference-in-Differences-estimator-should-I-use/), software and tutorials, online textbook resources, and the [DID you know that… blog](https://credible-answers.github.io/nextjs-blog/).
+
 Scott Cunningham's [Scott's Mixtape Substack](https://causalinf.substack.com/) is probably the best place on the internet for current discussions on DiD innovations. 
 
 Beatriz Gietner's [DiD Digest](https://substack.com/@diddigest) has some really amazing in depth entries on the mechanisms behind recent DiD innovations.
 
-Pedro Sant'Anna has shared a comprehensive list of [DiD resources](https://psantanna.com/did-resources/) on his personal website.
+Pedro H.C. Sant'Anna's [DiD resources](https://psantanna.com/did-resources/) include a 14-lecture course, shorter overview decks, a practitioner checklist, and replication materials for the *Journal of Economic Literature* practitioner's guide.
 
-Jonathan Roth has shared a comprehensive list of [DiD resources](https://www.jonathandroth.com/did-resources/) on his personal website.
+Jonathan Roth's [DiD resources](https://www.jonathandroth.com/did-resources/) link to [Advanced DiD course materials](https://github.com/Mixtape-Sessions/Advanced-DID), including lecture slides and coding exercises on staggered treatment and violations of parallel trends.
 
 Christine Cai has a [working document](https://christinecai.github.io/PublicGoods/applied_micro_methods.pdf) which lists recent papers using different methods including DiDs.
 
